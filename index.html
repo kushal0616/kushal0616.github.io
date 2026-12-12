@@ -1,136 +1,104 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hongye Liu | Economics · Tsinghua University</title>
-  <meta name="description" content="Hongye Liu is a PhD student in theoretical economics at Tsinghua University studying the economics of data and algorithms.">
-  <meta name="theme-color" content="#f5f5f6">
-  <meta property="og:title" content="Hongye Liu | Economics">
-  <meta property="og:description" content="PhD student at Tsinghua University studying the economics of data and algorithms.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://hongyeliu-econ.github.io/">
-  <link rel="canonical" href="https://hongyeliu-econ.github.io/">
-  <link rel="icon" type="image/png" sizes="144x144" href="favicon.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="favicon.png">
-  <link rel="preload" href="newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="noto-serif-sc-name.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "mainEntity": {
-      "@type": "Person",
-      "name": "Hongye Liu",
-      "image": "https://hongyeliu-econ.github.io/portrait.png",
-      "url": "https://hongyeliu-econ.github.io/",
-      "affiliation": { "@type": "CollegeOrUniversity", "name": "Tsinghua University" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Renmin University of China" }
-    }
-  }
-  </script>
-  <script>
-    try {
-      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
-    } catch {}
-  </script>
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="site.js?v=3" defer></script>
-  <script src="mesh.js?v=3" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>primerecomp - Play Metroid Prime Remastered Natively</title>
+<meta name="description" content="Download primerecomp for Windows. PrimeRecomp runs Metroid Prime Remastered natively with static recompilation on Windows, macOS Apple Silicon, and Linux including Steam Deck.">
+<meta name="keywords" content="primerecomp, PrimeRecomp, Metroid Prime Remastered, native port, Windows download, macOS Apple Silicon, Linux, Steam Deck, static recompilation">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/kushal0616/primerecomp">
+<meta property="og:title" content="primerecomp - Play Metroid Prime Remastered Natively">
+<meta property="og:description" content="PrimeRecomp runs Metroid Prime Remastered natively on Windows, macOS Apple Silicon, and Linux including Steam Deck. Download and get started.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/kushal0616/primerecomp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="primerecomp - Play Metroid Prime Remastered Natively">
+<meta name="twitter:description" content="Download PrimeRecomp for Windows and run Metroid Prime Remastered natively with static recompilation.">
 </head>
-<body>
-  <canvas id="background" aria-hidden="true"></canvas>
-  <a href="#main" class="skip">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a class="emblem" href="#about" aria-label="Home">
-        <img src="favicon.png" width="44" height="44" alt="">
-      </a>
-      <nav id="sections" aria-label="Main">
-        <a href="#about" aria-current="location">About</a>
-        <a href="#research">Research</a>
-        <a href="#education">Education</a>
-      </nav>
-      <div class="settings">
-        <button id="theme" type="button" class="icon-button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
-          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 13.6A9 9 0 0 1 10.4 3.3a8.9 8.9 0 1 0 10.3 10.3Z"/></svg>
-          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-        </button>
-        <button id="menu" type="button" class="icon-button" aria-label="Navigation" aria-controls="sections" aria-expanded="false" hidden>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
+<body style="margin:0; padding:0; background:linear-gradient(180deg,#eef4ff 0%,#f8fafc 45%,#ffffff 100%); font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:#172033; line-height:1.65;">
+<main style="max-width:980px; width:calc(100% - 32px); margin:28px auto; padding:clamp(20px,4vw,48px); background:#ffffff; border-radius:24px; box-shadow:0 18px 50px rgba(15,23,42,0.12); box-sizing:border-box;">
 
-  <main id="main">
-    <section id="about" class="wrap intro" aria-labelledby="name">
-      <h1 id="name">
-        <span>Hongye <em>Liu</em></span>
-        <span class="name-divider" aria-hidden="true">|</span>
-        <span class="name-zh" lang="zh-Hans">刘弘烨</span>
-      </h1>
-      <div class="portrait">
-        <img src="portrait.png" width="1254" height="1254" alt="Hongye Liu’s profile image" fetchpriority="high">
-      </div>
-      <div class="bio">
-        <p>I’m a second-year PhD student in theoretical economics at Tsinghua University’s School of Economics and Management.</p>
-        <p>I study the economics of <strong>data and algorithms</strong>.</p>
-        <div class="contact">
-          <a href="mailto:liuhongy25@mails.tsinghua.edu.cn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.25 6.25a2 2 0 0 0 2.5 0L20.5 6"/></svg>
-            <span id="email">liuhongy25@mails.tsinghua.edu.cn</span>
-          </a>
-          <button type="button" data-copy="email" aria-label="Copy email address" title="Copy email address" hidden>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M4 15V5.5A2.5 2.5 0 0 1 6.5 3H16"/></svg>
-          </button>
-          <span class="feedback" role="status"></span>
-        </div>
-      </div>
-    </section>
+<h1 style="font-size:clamp(28px,5vw,46px); line-height:1.15; margin:0 0 16px 0; color:#0f172a; letter-spacing:-0.03em;">🎮 primerecomp - Play Metroid Prime Remastered Natively</h1>
 
-    <div class="wrap details">
-      <section id="research" class="section" aria-labelledby="research-title">
-        <h2 id="research-title">Research</h2>
-        <article>
-          <div class="meta"><span>Working paper</span><time datetime="2026-12-11">December 2026</time></div>
-          <h3><a href="https://xz-econ.github.io/Papers/MbAC.pdf" target="_blank" rel="noopener">Memory-based Algorithmic Collusion</a></h3>
-          <p class="authors">With <a href="https://xz-econ.github.io/" target="_blank" rel="noopener">Zhang Xu</a> and <a href="https://zhaowei-econ.github.io/" target="_blank" rel="noopener">Wei Zhao</a></p>
-          <details class="abstract">
-            <summary>
-              Summary
-              <svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
-            </summary>
-            <p>Can two algorithms learn to cooperate if they remember only the last round of play? We study a repeated prisoner’s dilemma in which both players use finite-precision Q-learning. We show that one round of memory can suffice. Under conditions we derive on payoffs, patience and the learning rate, the players cooperate with each other a positive fraction of the time even as experimentation vanishes.</p>
-          </details>
-        </article>
-      </section>
+<p style="font-size:18px; margin:0 0 18px 0; color:#334155;">PrimeRecomp runs <em>Metroid Prime Remastered</em> (Nintendo Switch, 2023) natively on Windows, macOS (Apple Silicon), and Linux, including the Steam Deck. The game's code is statically recompiled.</p>
 
-      <section id="education" class="section" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <div class="studies">
-          <div>
-            <div class="school"><h3>Tsinghua University</h3><span>In progress</span></div>
-            <p>PhD in Theoretical Economics</p>
-            <p class="department">Department of Economics, School of Economics and Management</p>
-          </div>
-          <div>
-            <div class="school"><h3>Renmin University of China</h3><span>2021 – 2025</span></div>
-            <p>Dual bachelor’s degrees in Economics and Mathematics</p>
-            <p class="department">School of Economics</p>
-          </div>
-        </div>
-      </section>
-    </div>
-  </main>
+<p style="margin:0 0 24px 0;">This page is written for Windows users who want a simple path to the download page and a clear explanation of what primerecomp provides. The download link below opens the project page where the application is made available.</p>
 
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© <span id="year">2026</span> Hongye Liu</span>
-      <q class="motto" cite="https://cultistsimulator.fandom.com/wiki/Sunset_Diaries">As within, so without. One way or another.</q>
-      <a class="to-top" href="#about">Back to top<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a>
-    </div>
-  </footer>
+<p style="margin:0 0 12px 0;">
+<a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="display:inline-block; padding:16px 28px; background:linear-gradient(135deg,#ff6b6b 0%,#f7b731 45%,#20bf6b 100%); color:#101827; font-size:18px; font-weight:800; text-decoration:none; border-radius:999px; box-shadow:0 14px 30px rgba(15,23,42,0.18); border:0;">Download PrimeRecomp</a>
+</p>
+
+<p style="margin:0 0 8px 0; font-size:15px; color:#64748b;">Primary project page: <a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:600; text-decoration:none;">https://github.com/kushal0616/primerecomp</a></p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">🚀 Getting Started</h2>
+<p style="margin:0 0 12px 0;">Getting started with primerecomp is centered on the project page. Open the download link, review the project information, and use the provided download option for the application. The page is the main source for the current release and project updates.</p>
+<p style="margin:0 0 12px 0;">The application is designed for end users who want to run the recompiled game on desktop systems. Windows is the main platform covered by this guide. The same project also supports macOS on Apple Silicon and Linux, including the Steam Deck.</p>
+<p style="margin:0 0 12px 0;">For chat and news, the project uses its Discord server. The server is also linked from the start screen. Bug reports belong on the project's Issues page.</p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">💻 What PrimeRecomp Does</h2>
+<p style="margin:0 0 12px 0;">PrimeRecomp is a native application for <em>Metroid Prime Remastered</em>. The game's code is statically recompiled, which means the project prepares the game code ahead of time for the target platform instead of using a traditional emulator approach. The result is a desktop application that runs the game natively on supported systems.</p>
+<p style="margin:0 0 12px 0;">The project covers Windows, macOS on Apple Silicon, and Linux, including the Steam Deck. This gives users on several desktop setups a direct way to launch the recompiled game without needing to manage a separate emulator configuration.</p>
+<p style="margin:0 0 12px 0;">The project page includes the download and release information. Use the primary button or the link in the download section to reach that page.</p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">📥 Download and Setup</h2>
+<p style="margin:0 0 12px 0;">Visit this link to download the application: <a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://github.com/kushal0616/primerecomp</a>.</p>
+<p style="margin:0 0 12px 0;">The link opens the project page. From there, use the download option provided by the project. The page is the correct place to find the application files and the latest project information.</p>
+<p style="margin:0 0 12px 0;">After downloading, open the application to begin. Keep the downloaded file in a folder you can easily find, such as your Downloads folder, so you can launch it again later.</p>
+<p style="margin:0 0 12px 0;">
+<a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="display:inline-block; padding:15px 26px; background:linear-gradient(135deg,#845ef7 0%,#22b8cf 50%,#51cf66 100%); color:#08111f; font-size:17px; font-weight:800; text-decoration:none; border-radius:14px; box-shadow:0 10px 24px rgba(15,23,42,0.16);">Open the Download Page</a>
+</p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">🪟 Windows Quick Start</h2>
+<p style="margin:0 0 12px 0;">Use this link for the Windows download path: <a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://github.com/kushal0616/primerecomp</a>. Visit this link to download the application.</p>
+<ol style="margin:0 0 12px 0; padding-left:24px;">
+<li style="margin:0 0 8px 0;">Open the project page using the download link.</li>
+<li style="margin:0 0 8px 0;">Use the download option shown on the page to get the application.</li>
+<li style="margin:0 0 8px 0;">Save the file in your Downloads folder or another folder you can find.</li>
+<li style="margin:0 0 8px 0;">After the download finishes, open the application from that folder.</li>
+<li style="margin:0 0 8px 0;">If you need help, use the project's Discord server or the Issues page for bug reports.</li>
+</ol>
+<p style="margin:0 0 12px 0;">The project page is the only download destination linked from this guide. It keeps the download path simple and avoids confusing extra steps.</p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">🎮 Supported Platforms</h2>
+<p style="margin:0 0 12px 0;">PrimeRecomp lists support for Windows, macOS on Apple Silicon, and Linux, including the Steam Deck. Windows users can follow the download link above. macOS and Linux users can use the same project page to find the files and information provided for those systems.</p>
+<ul style="margin:0 0 12px 0; padding-left:24px;">
+<li style="margin:0 0 8px 0;"><strong>Windows:</strong> Native desktop support for the recompiled application.</li>
+<li style="margin:0 0 8px 0;"><strong>macOS:</strong> Support for Apple Silicon systems.</li>
+<li style="margin:0 0 8px 0;"><strong>Linux:</strong> Desktop Linux support.</li>
+<li style="margin:0 0 8px 0;"><strong>Steam Deck:</strong> Included through the Linux support path.</li>
+</ul>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">🧩 Main Features</h2>
+<ul style="margin:0 0 12px 0; padding-left:24px;">
+<li style="margin:0 0 8px 0;"><strong>Native game execution:</strong> PrimeRecomp runs the game natively on supported desktop platforms.</li>
+<li style="margin:0 0 8px 0;"><strong>Static recompilation:</strong> The game's code is statically recompiled for the target platform.</li>
+<li style="margin:0 0 8px 0;"><strong>Windows desktop path:</strong> A straightforward download route for Windows users.</li>
+<li style="margin:0 0 8px 0;"><strong>Apple Silicon support:</strong> macOS support is provided for Apple Silicon systems.</li>
+<li style="margin:0 0 8px 0;"><strong>Linux and Steam Deck support:</strong> The project includes Linux, including the Steam Deck.</li>
+<li style="margin:0 0 8px 0;"><strong>Project community:</strong> Discord is available for chat, news, and project updates.</li>
+<li style="margin:0 0 8px 0;"><strong>Issue tracking:</strong> Bug reports go on the project's Issues page.</li>
+</ul>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">🛠️ Troubleshooting</h2>
+<p style="margin:0 0 12px 0;">If the project page does not open, check your internet connection and try the link again. If your browser asks where to save the file, choose your Downloads folder so the application is easy to find.</p>
+<p style="margin:0 0 12px 0;">If the download does not begin, return to the project page and use the download option shown there. The project page is the main location for the application files.</p>
+<p style="margin:0 0 12px 0;">If you need direct help, join the Discord server. For reproducible problems and bug reports, use the project's Issues page so the report can be tracked.</p>
+<p style="margin:0 0 12px 0;">Discord: <a href="https://discord.gg/CdwFjGCEGf" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://discord.gg/CdwFjGCEGf</a></p>
+<p style="margin:0 0 12px 0;">Issues: <a href="https://github.com/kushal0616/primerecomp/issues" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://github.com/kushal0616/primerecomp/issues</a></p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">💬 Community and Help</h2>
+<p style="margin:0 0 12px 0;">The project's Discord server is the place for chat and news. It is also listed as <strong>DISCORD</strong> on the start screen. Use the server to ask questions, follow project updates, and connect with other users.</p>
+<p style="margin:0 0 12px 0;">Join the Discord server here: <a href="https://discord.gg/CdwFjGCEGf" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://discord.gg/CdwFjGCEGf</a>.</p>
+<p style="margin:0 0 12px 0;">Bug reports go on the project's Issues page. Including clear details about what happened helps the project team review the report.</p>
+
+<h2 style="font-size:clamp(22px,3.4vw,30px); line-height:1.25; margin:36px 0 12px 0; color:#0f172a;">❓ FAQ</h2>
+<p style="margin:0 0 8px 0;"><strong>What is primerecomp?</strong><br>PrimeRecomp runs <em>Metroid Prime Remastered</em> natively on Windows, macOS Apple Silicon, and Linux including the Steam Deck. The game's code is statically recompiled.</p>
+<p style="margin:0 0 8px 0;"><strong>Where do I download PrimeRecomp?</strong><br>Visit this link to download the application: <a href="https://github.com/kushal0616/primerecomp" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://github.com/kushal0616/primerecomp</a>.</p>
+<p style="margin:0 0 8px 0;"><strong>Does this guide cover Windows?</strong><br>Yes. The primary download button and Windows Quick Start section guide Windows users to the project page. The same project also lists macOS Apple Silicon and Linux including Steam Deck support.</p>
+<p style="margin:0 0 8px 0;"><strong>What should I do after downloading?</strong><br>Open the application from the folder where you saved it. If you need help, use the Discord server. For bug reports, use the Issues page.</p>
+<p style="margin:0 0 8px 0;"><strong>Where can I get help?</strong><br>Use the Discord server for chat and news: <a href="https://discord.gg/CdwFjGCEGf" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://discord.gg/CdwFjGCEGf</a>. Bug reports go on Issues: <a href="https://github.com/kushal0616/primerecomp/issues" target="_blank" rel="noopener" style="color:#0b63ce; font-weight:700; text-decoration:none;">https://github.com/kushal0616/primerecomp/issues</a>.</p>
+
+</main>
 </body>
 </html>
